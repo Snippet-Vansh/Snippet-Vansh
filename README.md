@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Vansh Vishwakarma</h1>
-<h3 align="center">Frontend developer from India · Building useful things for the web</h3>
+<h3 align="center">Full Stack Developer from India · Building useful things for the web</h3>
 
 <p align="center">
   <a href="https://github.com/Snippet-Vansh"><img src="https://komarev.com/ghpvc/?username=Snippet-Vansh&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS" alt="Profile views" /></a>
@@ -13,7 +13,7 @@
 
 ## 👨‍💻 About me
 
-- 🌱 Currently learning **full-stack development**
+- 🌱 Currently learning **Generative AI**
 - 🔭 Building **[SapiMus](https://github.com/Snippet-Vansh/SapiMus)**
 - 🤝 Open to collaborating on **[DermaCare](https://github.com/Snippet-Vansh/DermaCare)**
 - 💬 Interested in frontend development, product building, and learning by making
