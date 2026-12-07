@@ -16,7 +16,7 @@
 - 🌱 Currently learning **Generative AI**
 - 🔭 Building **[SapiMus](https://github.com/Snippet-Vansh/SapiMus)**
 - 🤝 Open to collaborating on **[DermaCare](https://github.com/Snippet-Vansh/DermaCare)**
-- 💬 Interested in frontend development, product building, and learning by making
+- 💬 Interested in development new web and mobile appllication, product building, and learning by making
 - 🏋️ Fun fact: I’m a gym lover
 - 📫 Reach me at **[vanshvishwakarma1514@gmail.com](mailto:vanshvishwakarma1514@gmail.com)**
 
