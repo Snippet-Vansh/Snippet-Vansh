@@ -15,7 +15,7 @@
 
 - 🌱 Currently learning **Generative AI**
 - 🔭 Building **[SapiMus](https://github.com/Snippet-Vansh/SapiMus)**
-- 🤝 Open to collaborating on **[DermaCare](https://github.com/Snippet-Vansh/DermaCare)**
+- 🤝 Open to collaborating on **[PassOP](https://github.com/Snippet-Vansh/PassOp)**
 - 💬 Interested in development new web and mobile appllication, product building, and learning by making
 - 🤖 Fun fact: its Me Vs Me
 - 📫 Reach me at **[vanshvishwakarma1514@gmail.com](mailto:vanshvishwakarma1514@gmail.com)**
@@ -25,7 +25,7 @@
 | Project | What it is | Link |
 |---|---|---|
 | **SapiMus** | A project I’m currently building | [View repository](https://github.com/Snippet-Vansh/SapiMus) · [Live demo](https://sapimus-alpha.vercel.app/) |
-| **DermaCare** | A project I’m open to collaborating on | [View repository](https://github.com/Snippet-Vansh/DermaCare) |
+| **PassOp** | A project I’m open to collaborating on | [View repository](https://github.com/Snippet-Vansh/PassOp) |
 
 ## 🛠️ Tools & technologies
 
