@@ -17,7 +17,7 @@
 - 🔭 Building **[SapiMus](https://github.com/Snippet-Vansh/SapiMus)**
 - 🤝 Open to collaborating on **[DermaCare](https://github.com/Snippet-Vansh/DermaCare)**
 - 💬 Interested in development new web and mobile appllication, product building, and learning by making
-- 🏋️ Fun fact: its Me Vs Me
+- 🤖 Fun fact: its Me Vs Me
 - 📫 Reach me at **[vanshvishwakarma1514@gmail.com](mailto:vanshvishwakarma1514@gmail.com)**
 
 ## 🚀 Featured projects
