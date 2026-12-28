@@ -1,0 +1,91 @@
+{
+  "username": "Snippet-Vansh",
+  "name": "Vansh",
+  "fullName": "Vansh Vishwakarma",
+  "role": "Full-stack developer building web, mobile, and GenAI projects",
+  "location": "Jabalpur, India",
+  "photo": "https://avatars.githubusercontent.com/u/227435627?v=4",
+  "about": [
+    {
+      "message": "Building now: a donation receipt generator",
+      "date": "today"
+    },
+    {
+      "message": "Learning: GenAI, RAG, and agent workflows",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped: PassOP, a password manager",
+      "date": "last month"
+    },
+    {
+      "message": "Started coding in 2024",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "Python",
+    "C++",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "MySQL",
+    "Tailwind CSS",
+    "Flutter",
+    "Dart",
+    "LangChain",
+    "LangGraph",
+    "RAG",
+    "MCP"
+  ],
+  "projects": [
+    {
+      "name": "donation-receipt-generator",
+      "url": "https://github.com/Snippet-Vansh/donation-receipt-generator",
+      "description": "Free, offline donation receipts with CSV imports and year-end summaries.",
+      "language": "JavaScript",
+      "tags": ["offline", "CSV", "nonprofits"]
+    },
+    {
+      "name": "Gen-AI-",
+      "url": "https://github.com/Snippet-Vansh/Gen-AI-",
+      "description": "A hands-on collection of LLM, RAG, agent, and deployment learning material.",
+      "language": "Jupyter Notebook",
+      "tags": ["LLMs", "RAG", "agents"]
+    },
+    {
+      "name": "PassOP",
+      "url": "https://github.com/Snippet-Vansh/PassOP",
+      "description": "A password manager with a React frontend, Express backend, and MongoDB.",
+      "language": "JavaScript",
+      "tags": ["React", "Express", "MongoDB"]
+    },
+    {
+      "name": "SapiMus",
+      "url": "https://github.com/Snippet-Vansh/SapiMus",
+      "description": "An interactive human anatomy and fitness learning platform.",
+      "language": "JavaScript",
+      "tags": ["learning", "health", "web"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Snippet-Vansh",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/vansh-vishwakarma-8a343932b/",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:vanshvishwakarma1514@gmail.com",
+      "icon": "email"
+    }
+  ]
+}
